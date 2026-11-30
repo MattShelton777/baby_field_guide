@@ -501,6 +501,18 @@
    "verse": "Isaiah 40:11",
    "segments": 3,
    "ref": "telegram:48"
+  },
+  {
+   "sent_at": "2026-11-30T17:51:37+00:00",
+   "week": 32,
+   "entries": [
+    "025",
+    "013",
+    "023"
+   ],
+   "verse": "Psalm 139:13\u201314",
+   "segments": 3,
+   "ref": "telegram:49"
   }
  ]
 }
