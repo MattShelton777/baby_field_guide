@@ -513,6 +513,18 @@
    "verse": "Psalm 139:13\u201314",
    "segments": 3,
    "ref": "telegram:49"
+  },
+  {
+   "sent_at": "2026-12-04T15:33:51+00:00",
+   "week": 32,
+   "entries": [
+    "021",
+    "017",
+    "019"
+   ],
+   "verse": "James 1:17",
+   "segments": 3,
+   "ref": "telegram:50"
   }
  ]
 }
