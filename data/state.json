@@ -525,6 +525,18 @@
    "verse": "James 1:17",
    "segments": 3,
    "ref": "telegram:50"
+  },
+  {
+   "sent_at": "2026-12-06T19:42:03+00:00",
+   "week": 33,
+   "entries": [
+    "018",
+    "020",
+    "015"
+   ],
+   "verse": "Malachi 4:6",
+   "segments": 3,
+   "ref": "telegram:51"
   }
  ]
 }
