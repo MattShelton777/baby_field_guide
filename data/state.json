@@ -549,6 +549,18 @@
    "verse": "Proverbs 3:5",
    "segments": 3,
    "ref": "telegram:52"
+  },
+  {
+   "sent_at": "2026-12-11T21:47:33+00:00",
+   "week": 33,
+   "entries": [
+    "025",
+    "023",
+    "029"
+   ],
+   "verse": "Joshua 1:9",
+   "segments": 3,
+   "ref": "telegram:53"
   }
  ]
 }
