@@ -561,6 +561,18 @@
    "verse": "Joshua 1:9",
    "segments": 3,
    "ref": "telegram:53"
+  },
+  {
+   "sent_at": "2026-12-13T18:40:58+00:00",
+   "week": 34,
+   "entries": [
+    "021",
+    "031",
+    "017"
+   ],
+   "verse": "Psalm 127:3",
+   "segments": 3,
+   "ref": "telegram:54"
   }
  ]
 }
